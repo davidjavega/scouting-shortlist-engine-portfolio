@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+jupyter
+openpyxl
+requests
+Pillow
+mplsoccer
